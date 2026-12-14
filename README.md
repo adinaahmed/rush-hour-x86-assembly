@@ -210,10 +210,11 @@ Tip: maximize the window before you start a game. The bigger the window, the big
 
 ```
 RUSH-HOUR/
-├── i242594_COALFINALPROJECT.sln          Visual Studio solution
-├── i242594_COALFINALPROJECT/
+├── RushHour.sln          Visual Studio solution
+├── RushHour/
 │   ├── Source.asm                        The entire game
-│   ├── i242594_COALFINALPROJECT.vcxproj  Project settings (MASM + Irvine32)
+│   ├── RH1.vcxproj  Project settings (MASM + Irvine32)
+|   ├── RH2.vcxproj.filters
 │   └── highscores.txt                    Saved high scores
 └── screenshots/                          Images used in this README
 ```

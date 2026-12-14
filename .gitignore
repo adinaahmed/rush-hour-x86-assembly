@@ -1,0 +1,22 @@
+# visual studio cache and settings
+.vs/
+*.user
+*.suo
+
+# build output
+Debug/
+Release/
+x64/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.tlog
+*.log
+*.recipe
+*.ipch
+
+# windows junk
+Thumbs.db
+desktop.ini
